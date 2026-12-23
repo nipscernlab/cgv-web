@@ -68,7 +68,10 @@ const _Z_AXIS = new THREE.Vector3(0, 0, 1);
 /** @type {any} */
 let _glyphMesh = null;
 
-/** ET (GeV) → splash radius in mm: 1 GeV ≈ 45, 10 ≈ 65, 100+ ≈ 100. */
+/**
+ * ET (GeV) → splash radius in mm: 1 GeV ≈ 45, 10 ≈ 65, 100+ ≈ 100.
+ * @param {number | null | undefined} etGev
+ */
 function _glyphRadiusMm(etGev) {
   const et = Math.max(0, etGev ?? 0);
   return 30 + 70 * Math.min(1, Math.log10(1 + et) / 2);

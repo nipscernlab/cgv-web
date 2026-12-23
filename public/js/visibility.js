@@ -401,7 +401,7 @@ export function applyClusterThreshold() {
         // The B5 glyph InstancedMesh lives in this group too — it has no
         // per-object threshold of its own (instances are compacted from the
         // lines' visible flags right below).
-        if (child.isInstancedMesh) continue;
+        if (/** @type {any} */ (child).isInstancedMesh) continue;
         const { etGev, eta, phi } = child.userData;
         child.visible = etGev >= thrClusterEtGev && _inEtaPhiRegion(eta, phi);
       }

@@ -45,7 +45,7 @@ function _build() {
     samples: 4, // keep MSAA when going through the composer
   });
   rt.texture.name = 'cgv-postfx';
-  _composer = new EffectComposer(renderer, rt);
+  _composer = new EffectComposer(/** @type {THREE.WebGLRenderer} */ (renderer), rt);
   _composer.addPass(new RenderPass(scene, camera));
   _bloomPass = new UnrealBloomPass(
     new THREE.Vector2(size.x, size.y),
