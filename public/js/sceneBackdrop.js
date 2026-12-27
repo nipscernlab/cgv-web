@@ -40,7 +40,10 @@ function _shade(hex, dl) {
   return new THREE.Color(hex).offsetHSL(0, 0, dl);
 }
 
-/** Builds the radial-gradient backdrop texture from the base colour. */
+/**
+ * Builds the radial-gradient backdrop texture from the base colour.
+ * @param {string} hex
+ */
 function _makeGradientTexture(hex) {
   const size = 512;
   const canvas = document.createElement('canvas');
